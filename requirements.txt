@@ -2,4 +2,4 @@
 # The Python *functions* are bundled from the project's dependency graph
 # (pyproject.toml + uv.lock, including the default `deploy` dependency-group), not from
 # this file.
-mkdocs-material==9.7.7
+mkdocs-material==9.8.2
